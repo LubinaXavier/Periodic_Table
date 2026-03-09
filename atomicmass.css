@@ -1,0 +1,164 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #E4F5FF;
+  color: #333;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #add5ed;
+  color: white;
+  padding: 10px 20px;
+}
+
+header .logo {
+  font-weight: 600;
+  font-size: 20px;
+  color: darkblue;
+}
+
+header .logo i {
+  font-size: 28px;
+}
+
+header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: darkblue;
+  font-size: 17px;
+}
+
+header nav a:hover {
+  color: black;
+}
+
+header input {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.page-header {
+  text-align: center;
+  margin: 40px 20px 20px;
+}
+
+.page-header h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: darkblue;
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.container {
+  max-width: 850px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+h1 {
+  color: #002366;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.formula {
+  font-size: 18px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #E3F2FD, #e0f7fa);
+  color: #002366;
+  border: 4px solid #0288D1;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  display: inline-block;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+select,
+button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #002366;
+  margin: 10px;
+  cursor: pointer;
+  background-color:  #E3F2FD;
+}
+
+button {
+  background: #ffb703;
+  border: none;
+  font-weight: bold;
+  color: #002366;
+}
+
+button:hover {
+  background: #fb8500;
+  color: white;
+}
+
+.calc-explanation {
+  margin-top: 25px;
+  text-align: left;
+  font-size: 18px;
+}
+
+.formula-box {
+background: #e6f0ff;
+ 
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.formula-box .compound {
+  color: #003399;
+  font-weight: 600;
+}
+
+.step-card {
+  background: #f9fcff;
+  border: 1px solid #cce0ff;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.step-card h4 {
+  margin: 0 0 8px;
+  color: #003399;
+}
+
+.step-card p {
+  margin: 4px 0;
+}
+
+.highlight {
+  font-weight: bold;
+  color: #cc3300;
+}
+
+.result-box {
+  background: #e8ffe8;
+  border: 2px solid #33aa33;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #007700;
+}

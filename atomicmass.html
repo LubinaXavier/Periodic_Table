@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atomic Mass</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/b3425f7943.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="atomicmass.css" />
+  <script src="atomicmass.js" defer></script>
+
+</head>
+
+<body>
+  <header>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html"
+            style="text-decoration:none; color:#333;">
+            <div class="logo"><i class="fa-solid fa-flask-vial"></i> ChemTable</div>
+        </a>
+        <nav>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html">Home</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/elements.html">Elements</a>
+         <a
+                href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/timeline.html">Timeline</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/quiz.html">Quiz</a>
+         <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/atomicmass.html">Atomic Mass</a>
+        </nav>
+        <input type="text" id="search-input" style="border:none;background-color: #add5ed" />
+    </header>
+
+
+  <div class="page-header">
+    <h1>Atomic Mass Calculator</h1>
+    <p>Select the Compound and know the Atomic Mass of that compound.</p>
+  </div>
+
+ <div class="container">
+
+    <div class="formula">
+      Formula: Total Sum of (Number of Atoms * Atomic Mass of Element)
+    </div>
+
+    <div>
+      <select id="compoundSelect"></select>
+      <button onclick="calculateMass()">Calculate</button>
+    </div>
+
+    <div id="steps" class="calc-explanation"></div>
+  </div>
+</body>
+
+</html>

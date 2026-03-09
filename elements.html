@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>elements</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/b3425f7943.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="elements.css" />
+</head>
+
+<body>
+   <header>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html"
+            style="text-decoration:none; color:#333;">
+            <div class="logo"><i class="fa-solid fa-flask-vial"></i> ChemTable</div>
+        </a>
+        <nav>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html">Home</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/elements.html">Elements</a>
+         <a
+                href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/timeline.html">Timeline</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/quiz.html">Quiz</a>
+         <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/atomicmass.html">Atomic Mass</a>
+        </nav>
+        <input type="text" id="search-input" style="border:none;background-color: #add5ed" />
+    </header>
+
+   <br>
+    <div class="today">
+        <div class="element-header">Today's Element</div>
+        <div class="element-container" id="elementContainer">
+
+            <div class="element-box">
+                <div class="symbol" id="elementSymbol">Au</div>
+                <div class="details">
+                    <h3 id="elementName">Gold</h3>
+                    <p>Atomic Number: <span id="elementNumber">79</span></p>
+                    <p>Mass: <span id="elementMass">196.97</span></p>
+                </div>
+            </div>
+            <div class="fact-box" id="elementFact">
+                <div class="element-fact"><strong>Did you know?</strong></div>
+                <div class=""> A single ounce of gold can be stretched into a gold thread 5 miles long!</div>
+            </div>
+            <div class="challenge">Mini-Challenge:</div>
+            <div class="question" id="elementQuestion">
+                What is the electron configuration of Gold?
+            </div>
+            <button class="reveal-btn" onclick="revealAnswer()">Reveal Answer</button>
+            <div class="answer" id="elementAnswer">
+                The electron configuration of Gold is [Xe] 4f14 5d10 6s1.
+            </div>
+        </div>
+    </div><br><br><br><br>
+
+     <h2>Real Life Applications of Elements</h2><br>
+    <div class="cards-container" id="cardsContainer">
+
+    </div><br><br>
+
+
+    <script src="elements.js" defer></script>
+
+</body>
+
+</html>

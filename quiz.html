@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Element Category Quiz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/b3425f7943.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="quiz.css" />
+  <script src="quiz.js" defer></script>
+
+</head>
+
+<body>
+
+   <header>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html"
+            style="text-decoration:none; color:#333;">
+            <div class="logo"><i class="fa-solid fa-flask-vial"></i> ChemTable</div>
+        </a>
+        <nav>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html">Home</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/elements.html">Elements</a>
+         <a
+                href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/timeline.html">Timeline</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/quiz.html">Quiz</a>
+         <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/atomicmass.html">Atomic Mass</a>
+        </nav>
+        <input type="text" id="search-input" style="border:none;background-color: #add5ed" />
+    </header>
+
+
+
+
+  <div class="page-header">
+    <h1>Element Category Quiz</h1>
+    <p>Test your knowledge! Select a category to begin the quiz.</p>
+  </div>
+
+
+  <div class="categories" id="categories">
+    <div class="container">
+      <div class="card" onclick="startQuiz('Timeline history')">
+        <div class="icon alkaline"><i class="fa-solid fa-fire"></i></div>
+        <h3>Timeline history</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Alkali Metals')">
+        <div class="icon alkali"><i class="fa-solid fa-atom"></i></div>
+        <h3>Alkali Metals</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Alkaline Earth Metals')">
+        <div class="icon alkaline"><i class="fa-solid fa-flask-vial"></i></div>
+        <h3>Alkaline Earth Metals</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Transition Metals')">
+        <div class="icon transition"><i class="fa-solid fa-vial"></i></div>
+        <h3>Transition Metals</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Halogens')">
+        <div class="icon halogen"><i class="fa-solid fa-globe"></i></div>
+        <h3>Halogens</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Noble Gases')">
+        <div class="icon noble"><i class="fa-solid fa-star"></i></div>
+        <h3>Noble Gases</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Metals')">
+        <div class="icon metal"><i class="fa-solid fa-paper-plane"></i></div>
+        <h3>Metals</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Metalloids')">
+        <div class="icon metalloid"><i class="fa-solid fa-pen"></i></div>
+        <h3>Metalloids</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Post-Transition Metals')">
+        <div class="icon post-transition"><i class="fa-solid fa-toolbox"></i></div>
+        <h3>Post-Transition Metals</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Lanthanides')">
+        <div class="icon lanthanide"><i class="fa-solid fa-compass"></i></div>
+        <h3>Lanthanides</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Actinides')">
+        <div class="icon actinide"><i class="fa-solid fa-magnet"></i></div>
+        <h3>Actinides</h3>
+      </div>
+      <div class="card" onclick="startQuiz('Periodic Table')">
+        <div class="icon periodic"><i class="fa-solid fa-flask"></i></div>
+        <h3>Periodic Table</h3>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="quiz-container"></div>
+
+
+  <div id="certificate">
+    <h2>Certificate of Achievement</h2>
+    <p id="cert-text"></p>
+  </div>
+
+
+</body>
+
+</html>

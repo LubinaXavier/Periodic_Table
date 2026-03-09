@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>timeline</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/b3425f7943.js" crossorigin="anonymous"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #E4F5FF;
+            color: #333;
+        }
+
+        body {
+            opacity: 1;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        body.fade-out {
+            opacity: 0;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #add5ed;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        header .logo {
+            font-weight: 600;
+            font-size: 20px;
+            color: darkblue;
+        }
+
+        header .logo i {
+            font-size: 28px;
+        }
+
+        header nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: darkblue;
+            font-size: 17px;
+        }
+
+        header nav a:hover {
+            color: black;
+        }
+
+
+        header input {
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 10px;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: #0288d1;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+
+        }
+
+        .entry {
+            padding: 20px;
+            background-color: #ffffff;
+            position: relative;
+            border-radius: 8px;
+            width: 40%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+
+        }
+
+        .entry:hover {
+
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .entry img {
+            width: 120px;
+            height: 150px;
+            border-radius: 10px;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        .entry-content {
+            display: flex;
+            align-items: center;
+        }
+
+        .text-content {
+            max-width: calc(100% - 100px);
+        }
+
+        .year {
+            font-weight: bold;
+            color: #0288d1;
+            margin-bottom: 5px;
+            font-size: 18px;
+        }
+
+        .scientist {
+            font-size: 19px;
+            font-weight: bold;
+            color: #1a237e;
+        }
+
+        .contribution {
+            font-size: 16px;
+            color: #555;
+        }
+
+        .left {
+            left: 0;
+        }
+
+        .right {
+            left: 55%;
+        }
+
+        @media screen and (max-width: 700px) {
+            .entry {
+                width: 100%;
+                left: 0 !important;
+            }
+
+            .timeline::after {
+                left: 20px;
+            }
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+            font-size: 40px;
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+     <header>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html"
+            style="text-decoration:none; color:#333;">
+            <div class="logo"><i class="fa-solid fa-flask-vial"></i> ChemTable</div>
+        </a>
+        <nav>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/home.html">Home</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/elements.html">Elements</a>
+         <a
+                href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/timeline.html">Timeline</a>
+        <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/quiz.html">Quiz</a>
+         <a href="https://lubinaxavier-73fbvbjt-8443.zcodecorp.in/html_css/script/JS%20MINI%20project/atomicmass.html">Atomic Mass</a>
+        </nav>
+        <input type="text" id="search-input" style="border:none;background-color: #add5ed" />
+    </header>
+
+   
+    <h2>History of the Periodic Table</h2><br><br>
+    <div class="timeline" id="timeline">
+
+
+    </div><br><br>
+    <script>
+        const timelineData = [
+                   {
+        year: "1808",
+        name: "John Dalton",
+        image: "dalton.jpeg",
+        contribution: "Developed the atomic theory explaining that matter is composed of atoms with fixed properties."
+    },
+
+      {
+        year: "1864",
+        name: "Lothar Meyer",
+        image: "meyer.png",
+        contribution: "Independently arranged elements by atomic volume, supporting periodic patterns in properties."
+    },
+        {
+            year: "1869",
+            name: "Dmitri Mendeleev",
+            image: "mendeleev.jpg",
+            contribution: "Created the first widely recognized periodic table arranging elements by atomic mass."
+        },
+
+           {
+        year: "1894",
+        name: "William Ramsay",
+        image: "ramsay.jpg",
+        contribution: "Discovered noble gases such as argon, neon, and krypton, expanding the periodic table."
+    },
+        {
+            year: "1913",
+            name: "Henry Moseley",
+            image: "henry.jpg",
+            contribution: "Rearranged the periodic table by atomic number instead of atomic mass."
+        },
+        {
+        year: "1915",
+        name: "Niels Bohr",
+        image: "bohr.jpg",
+        contribution: "Developed the Bohr model explaining electron orbits and energy levels within atoms."
+    },
+        {
+            year: "1932",
+            name: "James Chadwick",
+            image: "chadwick.webp",
+            contribution: "Discovered the neutron, providing further understanding of atomic structure."
+        },
+        {
+            year: "1945",
+            name: "Glenn T. Seaborg",
+            image: "Glenn.jpg",
+            contribution: "Expanded the periodic table with the discovery of transuranium elements."
+        },
+        {
+            year: "1952",
+            name: "Robert G. Lang",
+            image: "robert.webp",
+            contribution: "Helped establish the modern layout of the periodic table based on quantum mechanics."
+        }
+  
+  
+ 
+    
+
+    ];
+
+    const timeline = document.getElementById("timeline");
+
+    timelineData.forEach((item, index) => {
+        const entry = document.createElement("div");
+        entry.className = "entry " + (index % 2 === 0 ? "left" : "right");
+        entry.innerHTML = `
+         <div class="entry-content">
+                <img src="${item.image}" alt="${item.name}">
+                <div class="text-content">
+                    <div class="year">${item.year}</div>
+                    <div class="scientist">${item.name}</div>
+                    <div class="contribution">${item.contribution}</div>
+                </div>
+            </div>
+        `;
+        timeline.appendChild(entry);
+    });
+    </script>
+</body>

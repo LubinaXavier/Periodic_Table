@@ -1,0 +1,260 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #E4F5FF;
+    color: #333;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #add5ed;
+    color: white;
+    padding: 10px 20px;
+}
+
+header .logo {
+    font-weight: 600;
+    font-size: 20px;
+    color: darkblue;
+}
+header .logo i {
+    font-size: 28px;
+}
+
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: darkblue;
+    font-size: 17px;
+}
+
+header nav a:hover {
+    color: black;
+}
+
+
+header input {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+main {
+    text-align: center;
+    padding: 20px;
+}
+
+main h1 {
+    font-size: 50px;
+    color: darkblue;
+}
+
+main p {
+    font-size: 18px;
+
+}
+
+.table-container {
+    display: grid;
+    grid-template-columns: repeat(18, 75px);
+    grid-auto-rows: 75px;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.element {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.element:hover {
+    transform: scale(1.40);
+    z-index: 1;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.element-number {
+    font-size: 14px;
+}
+
+.element-symbol {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.element-name {
+    font-size: 10px;
+}
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.legend div {
+    margin: 5px 15px;
+    font-size: 0.9rem;
+}
+
+.legend .color {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    margin-right: 5px;
+    border: 1px solid #999;
+    vertical-align: middle;
+}
+
+.color.alkali {
+    background-color: #FFCCCC;
+}
+
+.color.alkaline-earth {
+    background-color: #FFDEDB;
+}
+
+.color.transition-metal {
+    background-color: #CCE0FF;
+}
+
+.color.lanthanide {
+    background-color: #D3FFFF;
+}
+
+.color.actinide {
+    background-color: #CCFAE5;
+}
+
+.color.post-transition-metal {
+    background-color: #D8F5D0;
+}
+
+.color.metalloid {
+    background-color: #FFFFCC;
+}
+
+.color.nonmetal {
+    background-color: #CCFFCC;
+}
+
+.color.halogen {
+    background-color: #FFD9CC;
+}
+
+.color.noble-gas {
+    background-color: #FFE6CC;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    }
+
+.popup.show {
+    display: flex;
+}
+
+.popup-content {
+    background: #E4F5FF;
+    padding: 25px 30px;
+    border-radius: 20px;
+    width: 600px;
+    max-width: 90%;
+    height: 500px;
+    max-height: 90%;
+    box-shadow: 0 10px 25px rgba(0, 150, 255, 0.2);
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    transform: scale(0.9);
+    color: #003366;
+}
+
+#close-popup {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    cursor: pointer;
+    font-size: 1.8rem;
+    color: #ff4c4c;
+}
+
+#close-popup:hover {
+    color: #0077cc;
+    transform: scale(1.2);
+}
+
+.popup-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#popup-symbol {
+    font-size: 70px;
+    font-weight: 700;
+    color: #00aaff;
+
+}
+
+#popup-symbol:hover {
+color: 0 0 5px #00aaff, 0 0 15px #80dfff;
+}
+
+#popup-name {
+    font-size: 30px;
+    font-weight: 600;
+    margin-top: 5px;
+    color: #005f99;
+}
+
+.popup-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.popup-info {
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: #ccefff;
+    box-shadow: 0 4px 10px rgba(0, 150, 255, 0.2);
+}
+
+.popup-info:hover {
+ /* transform: scale(1.05); */
+    background: #b0e0ff;
+    box-shadow: 0 8px 15px rgba(0, 180, 255, 0.3);
+}
+
+.popup-desc {
+    margin-top: 10px;
+    font-size: 24px;
+    line-height: 1.5;
+    background: #d0f0ff;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 5px rgba(0, 150, 255, 0.2);
+    text-align: justify;
+    color: #003366;
+}

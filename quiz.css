@@ -1,0 +1,199 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #E4F5FF;
+    color: #333;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #add5ed;
+    color: white;
+    padding: 10px 20px;
+}
+
+header .logo {
+    font-weight: 600;
+    font-size: 20px;
+    color: darkblue;
+}
+header .logo i {
+    font-size: 28px;
+}
+
+header nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: darkblue;
+    font-size: 17px;
+}
+
+header nav a:hover {
+    color: black;
+}
+
+
+header input {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+    .page-header {
+      text-align: center;
+      margin: 40px 20px 20px;
+    }
+
+    .page-header h1 {
+      font-size: 40px;
+      font-weight: bold;
+      color: darkblue;
+      margin-bottom: 10px;
+    }
+
+    .categories {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1000px;
+    }
+
+    .card {
+      background: rgb(204, 230, 232);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    h3{
+      font-size: 20px;
+      color:darkblue;
+
+    }
+    .icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 10px;
+      font-size: 28px;
+      color: white;
+    }
+
+    .alkali {
+      background-color: #ff6f61;
+    }
+
+    .alkaline {
+      background-color: #f4a300;
+    }
+
+    .transition {
+      background-color: #4caf50;
+    }
+
+    .halogen {
+      background-color: #9b59b6;
+    }
+
+    .noble {
+      background-color: #ff4d6d;
+    }
+
+    .metal {
+      background-color: #00bcd4;
+    }
+
+    .metalloid {
+      background-color: #ffa726;
+    }
+
+    .post-transition {
+      background-color: #26a69a;
+    }
+
+    .lanthanide {
+      background-color: #e67e22;
+    }
+
+    .actinide {
+      background-color: #c0392b;
+    }
+    .periodic{
+        background-color:  #ff4d6d;
+    }
+    #quiz-container,
+    #certificate {
+      display: none;
+      max-width: 700px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .question {
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 15px;
+    }
+
+    .options button {
+      display: block;
+      width: 100%;
+      margin: 8px 0;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #e3f2fd;
+      font-size: 16px;
+      cursor: pointer;
+    }
+   .options button:hover {
+      background: #bbdefb;
+    }
+ 
+    .back-btn {
+      margin-top: 20px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background: darkblue;
+      color: white;
+      cursor: pointer;
+    }
+   
+    #certificate {
+      text-align: center;
+      background: #fdf3e7;
+      border: 2px solid #f1c40f;
+    }
+
+    #certificate h2 {
+      color: #d35400;
+    }
+    .options button.correct {
+  background-color: #4CAF50 ;
+  color: white ;
+}
+.options button.wrong {
+  background-color: #f44336 ;
+  color: white ;
+}
